@@ -1,0 +1,14 @@
+.container {
+  width: 598px;
+  margin: 0 auto;
+  padding: 12px;
+}
+
+.row {
+  display: flex;
+  flex: 0 0 auto;
+
+  &.flex-column {
+    flex-direction: column;
+  }
+}

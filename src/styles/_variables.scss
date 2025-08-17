@@ -1,0 +1,27 @@
+:root {
+  /* Цвета текста */
+  --Text-Contrast: #fff;
+  --State-Text-Primary: #272733;
+  --Text-Disabled: #A6A6A6;
+
+  /* Фон */
+  --Background-Accent: #272733;
+  --Background-Primary-Hover: #151515;
+  --Background-Primary-Press: #151515;
+  --State-Background-Focus: #C5D1F7;
+  --State-Background-Disabled: #EFEFEF;
+
+  /* Иконки */
+  --Icon-Contrast: #fff;
+  --Icon-Disabled: #BFBFBF;
+
+  /* Радиус */
+  --Radius_2: 8px;
+
+  /* Дополнительные цвета */
+  --Secondary-Bg: #e9eef5;
+  --Secondary-Hover: #E2EBEE;
+  --Danger-Bg: #e53935;
+  --Danger-Hover: #d32f2f;
+  --Danger-Press: #b71c1c;
+}

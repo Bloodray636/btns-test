@@ -1,0 +1,119 @@
+.btn {
+    font-family: "IBM Plex Sans", sans-serif;
+    border: none;
+    border-radius: var(--Radius_2);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    margin: 14px auto;
+    line-height: 20px;
+
+    svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    &.large { 
+        padding: 12px 16px; 
+        font-size: 16px; 
+        font-weight: 600; 
+        height: 40px; 
+    }
+    &.medium { 
+        padding: 8px 12px; 
+        font-size: 14px; 
+        font-weight: 600; 
+        height: 40px; 
+    }
+    &.small { 
+        padding: 2px 8px; 
+        font-size: 12px; 
+        font-weight: 400; 
+        height: 28px; 
+    }
+
+    /* Primary */
+    &.primary {
+        background: var(--Background-Accent);
+        color: var(--Text-Contrast);
+
+    &:hover { 
+        background: var(--Background-Primary-Hover); 
+    }
+    &:active { 
+        background: var(--Background-Primary-Press); 
+    }
+    &:focus { 
+        background: var(--Background-Primary-Hover); 
+        outline: 3px solid var(--State-Background-Focus); 
+    }
+    &:disabled { 
+        background: var(--State-Background-Disabled); 
+        color: var(--Text-Disabled); 
+        cursor: not-allowed; 
+    }
+
+    svg { 
+        fill: var(--Icon-Contrast); 
+    }
+        &:disabled svg { 
+            fill: var(--Icon-Disabled); 
+        }
+    }
+
+  /* Secondary */
+  &.secondary {
+    background: var(--Secondary-Bg);
+    color: var(--State-Text-Primary);
+
+    &:hover, 
+    &:active { 
+        background: var(--Secondary-Hover); 
+    }
+    &:focus { 
+        outline: 3px solid var(--State-Background-Focus); 
+    }
+    &:disabled { 
+        background: var(--State-Background-Disabled); 
+        color: var(--Text-Disabled); 
+        cursor: not-allowed; 
+    }
+    svg { 
+        fill: var(--State-Text-Primary); 
+    }
+    &:disabled svg { 
+        fill: var(--Icon-Disabled); 
+    }
+  }
+
+  /* Danger */
+  &.danger {
+    background: var(--Danger-Bg);
+    color: var(--Text-Contrast);
+
+    &:hover { 
+        background: var(--Danger-Hover); 
+    }
+    &:active { 
+        background: var(--Danger-Press); 
+    }
+    &:focus { 
+        outline: 3px solid var(--State-Background-Focus); 
+    }
+    &:disabled { 
+        background: var(--State-Background-Disabled); 
+        color: var(--Text-Disabled); 
+        cursor: not-allowed; 
+    }
+
+    svg { 
+        fill: var(--Icon-Contrast); 
+    }
+    &:disabled svg { 
+        fill: var(--Icon-Disabled); 
+    }
+  }
+}
